@@ -27,7 +27,7 @@
 </div>
 
 <!--
-个人主页，非官方。角色原画 © 鹰角网络，来自《明日方舟：终末地》官网，已裁切并做双色网点处理。
+个人主页，非官方。角色原画 © 鹰角网络，来自《明日方舟：终末地》官网，已裁切并做双色网点处理。庄方宜是我老婆
 https://endfield.hypergryph.com/operator
 祀 https://web.hycdn.cn/endfield/official-v4/_next/static/media/jsspsi.fea4b0c4.png
 庄方宜 https://web.hycdn.cn/endfield/official-v4/_next/static/media/zhuangfy.c6750f9c.png
