@@ -3,7 +3,7 @@
   <p>
     <a href="https://space.bilibili.com/56831499" title="打开 Aster1sm_ 的 B 站主页"><img src="./assets/bilibili.svg" alt="Bilibili · Aster1sm_"></a>
     <a href="mailto:90410623gzl@gmail.com" title="写邮件给 SILENTGOD"><img src="./assets/gmail.svg" alt="90410623gzl@gmail.com"></a>
-    <img src="https://komarev.com/ghpvc/?username=SILENTGOD0726&amp;label=PROFILE+VIEWS&amp;color=688856&amp;style=for-the-badge" height="34" alt="主页浏览量 · Profile views" title="累计浏览次数，含重复访问">
+    <img src="https://komarev.com/ghpvc/?username=SILENTGOD0726&amp;label=PROFILE+VIEWS&amp;color=688856&amp;style=for-the-badge" height="28" alt="主页浏览量 · Profile views" title="累计浏览次数，含重复访问">
   </p>
   <picture><source media="(max-width: 600px)" srcset="./assets/fjnu-mobile.svg"><img src="./assets/fjnu.svg" width="100%" alt="福建师范大学 · Fujian Normal University"></picture>
   <table align="center">
